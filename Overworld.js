@@ -13,6 +13,22 @@ class Overworld {
         };
         image.src = "/images/maps/DemoLower.png";
 
+        const shadow = new Image();
+        shadow.onload = () => {
+            this.ctx.drawImage(
+                shadow,
+                0,
+                0,
+                32,
+                32,
+                x * 16 -8,
+                y * 16 -18,
+                32,
+                32,
+            );
+        }
+        shadow.src = "/images/characters/shadow.png"
+
         const x = 5;
         const y = 6;
 
@@ -32,4 +48,5 @@ class Overworld {
         }
         hero.src = "/images/characters/people/hero.png"
     }
+
 }
